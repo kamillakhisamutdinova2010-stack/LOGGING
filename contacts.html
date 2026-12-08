@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="catalog-page contacts-page">
+
+    <!-- СВЕТЛАЯ ШАПКА -->
+    <header class="catalog-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo" aria-label="На главную">
+                <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                    <circle cx="18" cy="18" r="17" stroke="#1C1C1C" stroke-opacity="0.5" stroke-width="1"/>
+                    <path d="M18 9L13 18H16L12 24H24L20 18H23L18 9Z" stroke="#1C1C1C" stroke-width="1.2" stroke-linejoin="round"/>
+                    <line x1="18" y1="24" x2="18" y2="27" stroke="#1C1C1C" stroke-width="1.2"/>
+                </svg>
+            </a>
+
+            <nav class="nav" id="contacts-nav-menu">
+                <ul class="nav-list">
+                    <li><a href="about.html" class="nav-link">О Компании</a></li>
+                    <li><a href="delivery.html" class="nav-link">Доставка и Оплата</a></li>
+                    <li><a href="contacts.html" class="nav-link active">Контакты</a></li>
+                    <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-contacts catalog-contacts">
+                <div class="contact-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <span>Пн-Вс 9:00 - 19:00</span>
+                </div>
+                <a href="tel:+78008888888" class="contact-item phone-link">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <span>+7 800 888 88 88</span>
+                </a>
+                <button class="btn btn-primary btn-sm open-modal-btn" data-subject="Заявка со страницы Контакты">
+                    ОСТАВИТЬ ЗАЯВКУ
+                </button>
+            </div>
+
+            <button class="burger burger-dark" id="burger-btn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ТЁМНАЯ ПАНЕЛЬ КАТЕГОРИЙ И ПОИСКА -->
+    <div class="catalog-subbar">
+        <div class="container subbar-container">
+            <ul class="catalog-categories">
+                <li><a href="catalog.html" class="cat-btn">Пиловочник хвойных пород</a></li>
+                <li><a href="catalog.html" class="cat-btn">Технологическая древесина (лежневка)</a></li>
+                <li><a href="catalog.html" class="cat-btn">Уголь древесный</a></li>
+                <li><a href="catalog.html" class="cat-btn">Пиломатериалы</a></li>
+                <li><a href="catalog.html" class="cat-btn">Европоддоны</a></li>
+            </ul>
+
+            <form action="catalog.html" method="get" class="catalog-search">
+                <input type="text" name="q" placeholder="Поиск..." aria-label="Поиск по каталогу">
+                <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </form>
+        </div>
+    </div>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ СТРАНИЦЫ -->
+    <main class="contacts-main">
+        <div class="container">
+            <div class="catalog-heading-block">
+                <h1 class="catalog-title">КОНТАКТЫ</h1>
+                <a href="index.html" class="back-home-link">ВЕРНУТЬСЯ НА <span class="accent-word">ГЛАВНУЮ</span></a>
+            </div>
+
+            <!-- НАШ ОФИС -->
+            <section class="location-block">
+                <div class="location-info">
+                    <h2 class="location-title">НАШ ОФИС</h2>
+                    <div class="location-underline"></div>
+
+                    <ul class="location-details">
+                        <li>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="#1C1C1C">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <span>Адрес: 385 Noah Place Suite 878</span>
+                        </li>
+                        <li>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="#1C1C1C">
+                                <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                            </svg>
+                            <span>Телефон: 8(83196)43610</span>
+                        </li>
+                        <li>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="#1C1C1C">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/>
+                            </svg>
+                            <span>Время работы: 9:00 - 21:00</span>
+                        </li>
+                        <li>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="#1C1C1C">
+                                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                            <span>E-mail: mrmuradov@yandex.ru</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="map-box map-pin-only">
+                    <div class="map-pin" aria-hidden="true">
+                        <svg width="34" height="44" viewBox="0 0 34 44" fill="none">
+                            <path d="M17 1C8.16 1 1 8.16 1 17c0 12.25 16 26 16 26s16-13.75 16-26C33 8.16 25.84 1 17 1z" fill="#84A811"/>
+                            <circle cx="17" cy="17" r="5.5" fill="#FFFFFF"/>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <!-- НАШ СКЛАД 1 -->
+            <section class="location-block">
+                <div class="location-info">
+                    <h2 class="location-title">НАШ СКЛАД 1</h2>
+                    <div class="location-underline"></div>
+
+                    <ul class="location-details">
+                        <li>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="#1C1C1C">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/>
+                            </svg>
+                            <span>Время работы: 9:00 - 21:00</span>
+                        </li>
+                        <li>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="#1C1C1C">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <span>Адрес: 385 Noah Place Suite 878</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="map-box">
+                    <div class="route-placeholder-card">
+                        Схемы проезда
+                        <br>
+                        (вставить изображение)
+                    </div>
+                </div>
+            </section>
+
+            <!-- НАШ СКЛАД 2 -->
+            <section class="location-block">
+                <div class="location-info">
+                    <h2 class="location-title">НАШ СКЛАД 2</h2>
+                    <div class="location-underline"></div>
+
+                    <ul class="location-details">
+                        <li>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="#1C1C1C">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/>
+                            </svg>
+                            <span>Время работы: 9:00 - 21:00</span>
+                        </li>
+                        <li>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="#1C1C1C">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <span>Адрес: 385 Noah Place Suite 878</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="map-box">
+                    <div class="route-placeholder-card">
+                        Схемы проезда
+                        <br>
+                        (вставить изображение)
+                    </div>
+                </div>
+            </section>
+
+            <!-- НАШИ РЕКВИЗИТЫ -->
+            <section class="requisites-section">
+                <h2 class="location-title">НАШИ РЕКВИЗИТЫ</h2>
+                <div class="location-underline"></div>
+
+                <div class="requisites-card">
+                    <div class="requisites-col">
+                        <p><strong>ИНН:</strong> 5221004940</p>
+                        <p><strong>КПП:</strong> 522101001</p>
+                        <p><strong>Адрес:</strong> 607800 г. Лукоянов, ул. Загородная, д. 64 б</p>
+                        <p><strong>Р/С:</strong> 40702810442240100309</p>
+                        <p><strong>Банк:</strong> Волго-Вятский банк ПАО Сбербанк г. Нижний Новгород</p>
+                    </div>
+
+                    <div class="requisites-col">
+                        <p><strong>К/С:</strong> 30101810900000000603</p>
+                        <p><strong>БИК:</strong> 042202603</p>
+                        <p><strong>Телефон/факс:</strong> (83196) 4-36-10</p>
+                        <p><strong>E-mail:</strong> mrMuradov@yandex.ru</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- ПОДВАЛ (FOOTER) -->
+    <footer class="footer" id="contacts">
+        <div class="container footer-grid">
+            <div class="footer-col footer-brand">
+                <a href="index.html" class="logo">
+                    <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                        <circle cx="18" cy="18" r="17" stroke="white" stroke-opacity="0.6" stroke-width="1"/>
+                        <path d="M18 9L13 18H16L12 24H24L20 18H23L18 9Z" stroke="white" stroke-width="1.2" stroke-linejoin="round"/>
+                        <line x1="18" y1="24" x2="18" y2="27" stroke="white" stroke-width="1.2"/>
+                    </svg>
+                </a>
+                <p class="footer-desc">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">ПРОДУКЦИЯ</h4>
+                <ul class="footer-links">
+                    <li><a href="catalog.html">Пиловочник</a></li>
+                    <li><a href="catalog.html">Уголь</a></li>
+                    <li><a href="catalog.html">Пиломатериалы</a></li>
+                    <li><a href="catalog.html">Европоддоны</a></li>
+                    <li><a href="catalog.html">Тех. Дрова</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">ИНФОРМАЦИЯ</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">О Компании</a></li>
+                    <li><a href="delivery.html">Доставка и Оплата</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-heading">КОНТАКТЫ</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:info@form.com">info@form.com</a></li>
+                    <li><a href="tel:+78008888888">882-587-3025</a></li>
+                    <li>6116 Willa River Suite 610</li>
+                </ul>
+            </div>
+
+            <div class="footer-col footer-subscribe">
+                <h4 class="footer-heading">ПОДПИСАТЬСЯ НА НОВОСТИ</h4>
+                <p class="subscribe-sub">Duis autem vel eum</p>
+                <form class="subscribe-form" id="subscribe-form">
+                    <div class="input-group">
+                        <svg class="mail-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                        <input type="email" placeholder="Email" required id="subscribe-email">
+                    </div>
+                    <button type="submit" class="btn btn-primary">ОСТАВИТЬ ЗАЯВКУ</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <!-- МОДАЛЬНОЕ ОКНО ЗАЯВКИ -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-window">
+            <button class="modal-close" id="modal-close" aria-label="Закрыть">&times;</button>
+            <h3 class="modal-title">Оставить заявку</h3>
+            <p class="modal-subtitle" id="modal-subject-text">Менеджер свяжется с вами в течение 15 минут</p>
+            <form id="callback-form" class="modal-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="+7 (___) ___-__-__" required>
+                <textarea rows="3" placeholder="Комментарий или объем заказа (необязательно)"></textarea>
+                <button type="submit" class="btn btn-primary btn-full">ОТПРАВИТЬ ЗАЯВКУ</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ВСПЛЫВАЮЩЕЕ УВЕДОМЛЕНИЕ -->
+    <div class="toast" id="toast">Заявка успешно отправлена! Мы скоро свяжемся с вами.</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
